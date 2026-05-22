@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Registration Status</h2>
+<div class="message">
+    <p>{{ message }}</p>
+</div>
+<div class="info">
+    <a href="{{ url_for('index') }}">Register another employee</a>
+</div>
+{% endblock %}

@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>Register Employee</h1>
+<form method="POST" action="{{ url_for('register') }}">
+    <label for="emp_id">Employee ID</label>
+    <input type="text" id="emp_id" name="emp_id" required>
+
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="department">Department (optional)</label>
+    <input type="text" id="department" name="department">
+
+    <button type="submit">Register</button>
+
+    <div class="info">
+        After registration, run <code>capture_faces.py</code> for this Employee ID
+        to capture face images, then run <code>train_model.py</code> and finally
+        <code>door_camera.py</code>.
+    </div>
+</form>
+{% endblock %}
